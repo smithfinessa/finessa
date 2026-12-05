@@ -11,6 +11,8 @@ FINESSA is the long-term plan for a lifelike, full-body tutor that can live insi
 
 ## Run locally
 
+**Reviewing an unmerged pull request?** Follow the preview checkout command in the pull request description, then start below at `python -m venv .venv`. The default clone command checks out `main`, not the proposed changes.
+
 Use Python 3.13, the version configured in GitHub Actions. For Android/Termux, see [the setup script](scripts/termux_setup.sh).
 
 ```bash
