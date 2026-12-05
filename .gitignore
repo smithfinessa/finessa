@@ -7,3 +7,6 @@ instance/*.db-*
 storage/cases/
 .pytest_cache/
 .DS_Store
+storage/avatar/
+/dist/
+/Finessa-*-core-repair.zip
